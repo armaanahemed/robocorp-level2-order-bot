@@ -1,0 +1,14 @@
+# For more details on the format and content:
+# https://github.com/robocorp/rcc/blob/master/docs/recipes.md#what-is-in-condayaml
+# Tip: Adding a link to the release notes of the packages helps maintenance and security.
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.12.8
+  - pip=24.3.1
+  - pip:
+      - robocorp-tasks==4.1.1
+      - robocorp-browser==2.4.0
+      - rpaframework==34.1.1
